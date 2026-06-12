@@ -2,6 +2,8 @@
 
 A full-stack web application that allows users to search YouTube channels and filter videos based on date range, duration, and other criteria. Built with a Node.js/Express backend and Next.js/React frontend.
 
+![App preview](frontend/public/preview.png)
+
 ## Features
 
 - **Channel Search**: Find videos from any YouTube channel by URL
